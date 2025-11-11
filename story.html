@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>История моего друга</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>История моего друга негра</h1>
+  <p>Однажды мой друг по имени Хамро забыл пренисти воду в школу, а вы знаете что случится если негр не принисёт воду в школу?</p>
+
+  <script>
+    const age = localStorage.getItem("userAge");
+    const classNum = localStorage.getItem("userClass");
+
+    if (!age || !classNum) {
+      alert("Пожалуйста, сначала заполни форму на главной странице!");
+      window.location.href = "index.html";
+    } else {
+      console.log(`Пользователь ${age} лет, ${classNum} класс`);
+    }
+  </script>
+</body>
+</html>
